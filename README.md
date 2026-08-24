@@ -10,6 +10,18 @@ Minha trajetória combina experiência em tecnologia da informação, gestão ad
 
 ## Projetos em destaque
 
+### [Resolve Aí](https://resolve-ai-mu.vercel.app/)
+
+Marketplace de serviços que aproxima pessoas com problemas de quem tem tempo e habilidade para resolvê-los. Organiza solicitações e soluções por categoria, prazo e valor, com um Índice de Resolução baseado em entregas, pontualidade e recorrência.
+
+### [Clássicos Via²R](https://www.classicosvia2r.com.br/)
+
+Plataforma de curadoria automotiva dedicada a veículos que marcaram gerações e apresentam potencial de valorização. Reúne catálogo pesquisável, filtros, detalhes de conservação e conteúdo para apoiar entusiastas e colecionadores.
+
+### [AutoScore AI](https://autoscore-ai.vercel.app/login)
+
+Plataforma de inteligência automotiva explicável que combina dados e imagens para produzir análises multimodais, evidências rastreáveis e uma nota clara, apoiando decisões mais seguras sobre veículos.
+
 ### [DCTECH — Soluções em Sistemas](https://github.com/dcfonsecaa/dctech-site)
 
 Portfólio profissional de soluções web sob medida. Desenvolvido com React, Vite, animações GSAP/Framer Motion e experiência visual com Three.js.
